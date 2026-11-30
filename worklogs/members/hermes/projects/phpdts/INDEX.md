@@ -2,6 +2,7 @@
 
 | Timestamp | Status | Summary | Log |
 | --- | --- | --- | --- |
+| `20261130-093610` | `completed` | FLASH：闪回 重构为原生探索／战斗／合成／解禁的单人轮回（FL1／FL2／FL4／FL5／FL3、3 死 1 禁、遗失包裹找回、乔乔随行），新增跨房间成就 658–660 与头衔技能 9341–9344；另修复反挂机／禁区死亡保存与《SETSUNA》眩晕／歌词；8200175→89b04d7，35 个 PHP 语法检查、2 个 JS 与 7 个模板编译、FLASH 144 断言与两条路线模拟及 7 份回归通过，laika 与 ANOTHER 各 1 条既有失败，未站点联调。 | [Open](logs/20261130-093610.md) |
 | `20261123-115039` | `completed` | 「X」系列装备改造道具与普通 QUEST 报酬对接拉取复核：9 款武器·防具改件（6 常规 + 3 上位契约）、1 禁商店上架与心核匣唯一合成、Q1～Q7 报酬改发可叠加改件、上下肢破坏代偿、Tooltip／对白／码语行人防用防拆；另含 PHP 8.6 兼容性审计文档与 AGENTS.md doc 口径；96433f2→8200175，16 个变更 PHP 语法检查、xharmer 152 PASS 与 7 份回归通过，laika 1 条既有断言仍在，未站点联调。 | [Open](logs/20261123-115039.md) |
 | `20261119-211710` | `completed` | 新增移动平台专属模板 `templates/mobile`（Dark Aero·TEMPLATEID=3）与手机版／原版双向切换：UA／Client Hints／iPadOS 识别、`dts_ui_mode` Cookie、账户 u_templateid=3、HUD＋拇指坞／平板双栏与全站导航；29ab8f5→96433f2，8 个变更 PHP 与 5 个 JS 语法检查、mobile 模板 27 PASS、ending UI 8、account UI 3（含 mobile）及 5 份回归通过；laika 1 条既有断言在改动前后同样失败，未实机／站点联调。 | [Open](logs/20261119-211710.md) |
 | `20261118-225346` | `completed` | 游戏内帮助全面重写与 AI 机体战后勤务修复拉取复核：帮助页按当前大房间重排并新增第 23 节 RuleSet 指南（6 异色 + 5 时光重现房间），四条结局路线正式入册；合成表与掉落表改为按模式缓存到 gamedata/templates 不再覆写受控模板；AI 机体改用 action 判定交战、战后可切换/部署并保留击杀来源；21d1e2f→29ab8f5，11 个变更 PHP 语法检查、9 个模板隔离编译与 7 份回归通过，laika 1 条既有断言在改动前后同样失败，未站点联调。 | [Open](logs/20261118-225346.md) |
