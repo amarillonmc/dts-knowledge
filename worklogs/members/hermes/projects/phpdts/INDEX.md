@@ -2,6 +2,7 @@
 
 | Timestamp | Status | Summary | Log |
 | --- | --- | --- | --- |
+| `20261207-093815` | `partial` | 解离凭证元素合成旁路补齐（oversight 推测与判定）：推测原遗漏=四路线只给解禁补了朱鹮元素分解、漏了解离 BOSS；63fb9f6 给 type 35/37/41 接 r_7/r_6/r_8。判定：type 35→配方7、type 41→配方8 实测逐项匹配，方式2与真解离有效；方式1 只有 4 只动物却需 5 槽，500 次×5 轮最多 4/5、0 次匹配，不成立；旧局 rand_emixfixres 缺 6–8 会空转并误标已发现。1 文件 +12，PHP lint、isolation 285 PASS、talent 94 PASS，3 处注释行尾空格。 | [Open](logs/20261207-093815.md) |
 | `20261207-092707` | `completed` | 响应式大头像动态 WebP 与静态回退：新增 129 幅 3 秒循环动态 WebP 大头像（覆盖 130 路径）及 `large_avatar.htm`，支持动态 WebP/减少动态判定、解码失败回退与图鉴交互展开；93a9e2d→edec26a，3 个变更 PHP 与 2 个 JS 语法检查、7 个模板编译、mobile 27 PASS、club25 templates 18 PASS 与 Q6/club23/club24 回归通过，未站点联调。 | [Open](logs/20261207-092707.md) |
 | `20261204-225012` | `completed` | 绯刹循迹伏击与红杀八教头任务追踪：教头挑战开始后绯刹 20% 跨地先攻、45 秒冷却、命中现形 120 秒，先攻标记统一为 `ai_first_strike`；副面板新增八教头位置与击破追踪并按终局收起；12099af→93a9e2d，8 个 PHP 语法检查、3 套副面板模板编译、ending_battle 267 PASS、ai93 隔离副本 469 PASS（原样在本机 7.4 假库桩 96 PASS 后既有中断）、ending_combat 108、isolation 285、FLASH 144、Q6 39，未站点联调。 | [Open](logs/20261204-225012.md) |
 | `20261204-132035` | `completed` | BUILD 成就奖励表修正与效率字段对齐：`build_grant_achievements()` 改读正式奖励目录（661–664 实发与登记表一致、通知使用正式成就／头衔名），rates 补 `budget_per_hour`／`qiegao_per_hour` 旧键名并让 UI 双键回退，补 `[hidden]` 强制隐藏；a610d51→12099af，3 个 PHP 语法检查、JS、7 个模板编译、BUILD 40 断言连跑 10 次全过及纸娃娃／Q6／赐福 UI 回归通过；上一轮奖励表与文案待办已落地，伴生火苗耐久上限仍未处理，未站点联调。 | [Open](logs/20261204-132035.md) |
